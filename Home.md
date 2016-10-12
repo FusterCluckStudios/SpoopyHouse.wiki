@@ -3,6 +3,6 @@ We have this concept for a fear inducing psychological horror game. Something th
 
 ---
 
-[Features] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Features)
-[Concept Art] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Concept)
-[Screenshots] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Screenshots)
+* [Features] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Features)
+* [Concept Art] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Concept)
+* [Screenshots] (https://github.com/FusterCluckStudios/SpoopyHouse/wiki/Screenshots)
